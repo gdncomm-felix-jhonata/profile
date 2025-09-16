@@ -1,4 +1,4 @@
-# Hi there, I'm \[Felix Jhonata\]! 👋
+# Hi there, I'm Felix Jhonata! 👋
 
 I'm an Android developer passionate about creating engaging and user-friendly mobile experiences. I specialize in building modern Android applications using **Jetpack Compose** and Kotlin, focusing on clean architecture and robust, scalable code.
 
